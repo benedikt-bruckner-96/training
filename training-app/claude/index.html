@@ -19,12 +19,19 @@
 <main>
   <div>
     <img src="icon-192.png" alt="">
-    <p>Trainings-Tracker wird geöffnet …</p>
-    <p><a id="go" href="https://claude.ai/artifact/1q9nXpiYGEbBvmke3vgXwC">Falls nichts passiert, hier tippen</a></p>
+    <p id="msg">Trainings-Tracker</p>
+    <p id="hint" style="color:#97A1AC;max-width:320px;margin:0 auto 18px">Zum Installieren: Chrome-Menü (drei Punkte) → <b>Installieren und Verknüpfung erstellen</b>. Danach öffnet das Symbol direkt deinen Tracker.</p>
+    <p><a id="go" href="https://claude.ai/artifact/1q9nXpiYGEbBvmke3vgXwC">Tracker jetzt öffnen</a></p>
   </div>
 </main>
 <script>
-  setTimeout(function(){ location.replace(document.getElementById('go').href); }, 400);
+  // nur weiterleiten, wenn vom Startbildschirm gestartet
+  var installed = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone;
+  if (installed){
+    document.getElementById('msg').textContent = 'Trainings-Tracker wird geöffnet …';
+    document.getElementById('hint').hidden = true;
+    setTimeout(function(){ location.replace(document.getElementById('go').href); }, 300);
+  }
 </script>
 </body>
 </html>
