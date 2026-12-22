@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Training</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#0F1720">
+<style>
+  html,body{margin:0;height:100%;background:#0F1720;color:#F1F4F7;font:16px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{height:100%;display:grid;place-items:center;text-align:center;padding:24px}
+  img{width:96px;height:96px;border-radius:22px}
+  a{color:#5EEAD4}
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <img src="icon-192.png" alt="">
+    <p>Trainings-Tracker wird geöffnet …</p>
+    <p><a id="go" href="https://claude.ai/artifact/1q9nXpiYGEbBvmke3vgXwC">Falls nichts passiert, hier tippen</a></p>
+  </div>
+</main>
+<script>
+  setTimeout(function(){ location.replace(document.getElementById('go').href); }, 400);
+</script>
+</body>
+</html>
